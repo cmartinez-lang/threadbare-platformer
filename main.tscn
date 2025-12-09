@@ -162,6 +162,9 @@ position = Vector2(1667, 1032)
 [node name="bouncingplatform3" parent="Platforms" instance=ExtResource("14_vivmo")]
 position = Vector2(519, 64)
 
+[node name="bouncingplatform3" parent="Platforms/bouncingplatform3" instance=ExtResource("14_vivmo")]
+position = Vector2(652, -200)
+
 [node name="bouncingplatform4" parent="Platforms" instance=ExtResource("14_vivmo")]
 position = Vector2(1286, 428)
 
